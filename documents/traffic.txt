@@ -1,0 +1,1 @@
+Traffic signals control vehicles at intersections. Adaptive timing can reduce queues.
